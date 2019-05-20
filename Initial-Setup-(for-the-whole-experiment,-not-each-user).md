@@ -7,6 +7,8 @@ _This is probably no new information for experienced git users_
 
 GitHub >> Local Git @ XFEL >> Working Copy for each user
 
+The local git for the experiment cannot be edited directly (just by git push / git pull), because there is no working copy in the Software directory. At some time especially **at the end of the experiment** the local git @ xfel will be pushed to GitHub.
+
 ## How to
 ```
 cd [experiment directory]/usr/Software/ 
