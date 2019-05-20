@@ -37,14 +37,9 @@ module load anaconda3/5.2
 ```
 
 ## Cloning data analysis git repository:
-For comissioning:
+For SQS 002195 (current experiment) :
 ```bash
-git clone /gpfs/exfel/exp/SQS/201921/p002430/usr/Software/kuschelware.git
-```
-
-For community experiment:
-```bash
-git clone /gpfs/exfel/exp/SQS/201802/p002176/usr/Software/kuschelware.git
+git clone /gpfs/exfel/exp/SQS/201802/p002195/usr/Software/XFEL2019_OnlineAnalysis.git
 ```
 
 This is a local repo that we’ll push to the online git repo at the end of the experiment.
@@ -103,7 +98,7 @@ PATH points to H5 file or  run directory of H5s
 PORT some computer port greater than 1000
 
 ## Useful scripts for online analysis
-Located in `kuschelware/scripts`. 
+Located in `XFEL2019_OnlineAnalysis/scripts`. 
 
 ### xfelmay2019-bgcalc.py
 Calculates the background on the TOF.
