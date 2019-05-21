@@ -1,7 +1,7 @@
 # getting started with git
 
 ## Initial Setup 
-see [Initial Setup (user)](initial-setup-user)
+see [Initial Setup (user)](initial-setup-(user))
 
 ## How to operate git  - basics
 
