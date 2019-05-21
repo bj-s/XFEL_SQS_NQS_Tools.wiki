@@ -18,7 +18,7 @@ Our terminology follows the terminology common at SQS
 
 For initial setup per experiment see ...
 
-For initial setup per user see (initial-setup-(user))
+For initial setup per user see [Initial Setup (User)](initial-setup-(user))
 
 ## GitLab / GitHub / Git
 
