@@ -1,7 +1,3 @@
-{:.no_toc}
-
-- TOC
-{:toc}
 
 # Control and DAQ
 
