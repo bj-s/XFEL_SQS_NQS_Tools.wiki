@@ -4,13 +4,14 @@ There are two servers / clusters in seperate networks, where the analysis is don
 
 There is an experiment directory from which the folders `usr` and `raw` are in sync on both clusters. `scratch` is not synced. 
 
-access to online servers from control PCs  ssh USER@exflonc## 
-
+Access to online servers from control PCs  
+`ssh USER@exflonc##`
 '##' can be 30-36 during beamtime, 36 at all times (SQS)
 
-access to (offline) maxwell server from internet PC    
-ssh USER@bastion.desy.de
-ssh max-exfl
+access to (offline) maxwell server from internet PC
+
+```ssh USER@bastion.desy.de
+ssh max-exfl```
 
 
 **The user home directories are not synced!**
