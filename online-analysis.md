@@ -39,4 +39,11 @@ Displays 2 windows; one showing the history of certain integrals (limits set in 
 
 The range of the TOF spectrum that is shown can be changed in this script in the `main` function.
 
-## Live View MCP Data
+## Live View MCP Data `imagepreview.py`
+
+...
+
+### Some Comments 
+(got this working with emulated stream of data from run 244 of experiment 2176)
+
+Apparently depending on experiment situation the paths for the devices or even the data structure changes. Right now (22.05.19) these changes have to be made in the python module `sqs_nqs_tools` in the file `dataaccess.py`. 
