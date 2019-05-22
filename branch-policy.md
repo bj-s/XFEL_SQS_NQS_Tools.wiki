@@ -1,7 +1,12 @@
 # Standard branches
 
 Master (stable version, eg. end of some beamtime)
+
 Develop (version where the development is done with; eg during beamtime)
+
+
+
+**Develop is the default branch **- this makes pulling code during beamtime for all - especially unexperienced git users - easier.
 
 ## How to merge from develop to master
 
