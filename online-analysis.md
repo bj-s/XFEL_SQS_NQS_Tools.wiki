@@ -1,3 +1,8 @@
+{:.no_toc}
+
+- TOC
+{:toc}
+
 # Control and DAQ
 
 For details and common fixes see:
