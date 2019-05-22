@@ -1,4 +1,4 @@
-
+[[_TOC_]]
 # Control and DAQ
 
 For details and common fixes see:
