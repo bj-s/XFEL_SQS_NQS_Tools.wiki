@@ -24,7 +24,7 @@ For initial setup per user see [Initial Setup (User)](initial-setup-(user))
 
 For a general introduction see ...
 
-For beamline / experiment specific information / introduction see ...
+For beamline / experiment specific information / introduction see [Introduction git](Introduction---Git)
 
 ## Online Analysis
 
