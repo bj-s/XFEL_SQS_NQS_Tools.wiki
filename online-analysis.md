@@ -17,6 +17,11 @@ how to open hdfview gui
 module load xray
 hdfview [filename]
 ```
+### Start an emulated live stream from existing h5 raw data
+```
+module load anaconda3/5.2
+karabo-bridge-serve-files [h5 data path] [port > 1000]
+```
 
 # Online Analysis Scripts
 
