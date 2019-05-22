@@ -25,4 +25,18 @@ karabo-bridge-serve-files [h5 data path] [port > 1000]
 
 # Online Analysis Scripts
 
-...
+In general online analysis scripts can be run in 'real' live mode with the argument `live` and in emulated live mode with the argument `tcp://127.0.0.1:[your chosen port here]`
+
+Online analysis scripts are located in the `scripts` directory.
+
+## Status of DataStream `daqalive.py`
+
+Displays a window showing either a red (no data stream) or green (data stream incoming) box.
+
+## Live View TOF Data `toflive.py`
+
+Displays 2 windows; one showing the history of certain integrals (limits set in code) over time and one window showing live tof together with a rolling average.
+
+The range of the TOF spectrum that is shown can be changed in this script in the `main` function.
+
+## Live View MCP Data
