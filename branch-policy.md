@@ -1,24 +1,30 @@
-# Standard branches
+# Branches
 
-Master (stable version, eg. end of some beamtime)
+## Standard Branches
 
-Develop (version where the development is done with; eg during beamtime)
+Master (version where the development is done with; eg during beamtime)
+
+Stable (stable version, eg. end of some beamtime)
 
 
+**Master is the default branch **- this makes pulling code during beamtime for all - especially unexperienced git users - easier.
 
-**Develop is the default branch **- this makes pulling code during beamtime for all - especially unexperienced git users - easier.
+## Further Branches
 
-## How to merge from develop to master
+Topic depended. You may open a new brand when you have to do significant changes eg. on dependencies like the python module.
+
+## How to merge from master to stable
 
 ref: https://stackoverflow.com/questions/14168677/merge-development-branch-with-master
+
 > I generally like to merge master into the development first so that if there are any conflicts, I can resolve in the development branch itself and my master remains clean.
 > 
-> ```
-> (on branch development)$ git merge master
-> (resolve any merge conflicts if there are any)
-> git checkout master
-> git merge development (there won't be any conflicts now)
-> ```
+```
+(on branch development)$ git merge stable
+(resolve any merge conflicts if there are any)
+git checkout stable
+git merge master (there won't be any conflicts now)
+```
 > 
 > There isn't much of a difference in the two approaches, but I have noticed sometimes that I don't want to merge the branch into master yet, after merging them, or that there is still more work to be done before these can be merged, so I tend to leave master untouched until final stuff.
 > 
