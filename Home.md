@@ -32,7 +32,7 @@ Online analysis accesses the data stream via Karabo Bridge.
 
 Various scripts based on python are available to monitor instruments while applying a fast first analysis.
 
-More information can be found ...
+More information can be found on the page [Online Analysis](online-analysis)
 
 ## Semi-Online Analysis
 
