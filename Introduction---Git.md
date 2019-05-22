@@ -34,4 +34,5 @@ git status
 
 see all available branches with  `git branch -a`
 
-setup another than default branch eg.: `git checkout python_module` (when git branch -a lists eg `remotes/origin/python_module`
+setup another than default branch eg.: `git checkout python_module` (when git branch -a lists eg `remotes/origin/python_module`)
+
