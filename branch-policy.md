@@ -25,6 +25,18 @@ git push origin [new branch name]
 ```
 There are even options to have locally a different name from what is on the gitlab (remote) repo. Therefore checkout the git documentation on branches.
 
+### How to check what branches are available
+
+see locally available
+```
+git branch
+```
+
+see all including those avaiable at remote / origin
+```
+git branch -a
+```
+
 ## How to merge from master to stable
 
 ```
