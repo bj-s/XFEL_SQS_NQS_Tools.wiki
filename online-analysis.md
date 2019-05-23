@@ -11,6 +11,10 @@ checkout what is reaching us in the data stream (bash)
 ```
 karabo-bridge-glimpse tcp://10.253.0.142:6666
 ```
+checkout the emulated stream
+```
+karabo-bridge-glimpse tcp://127.0.0.1:[your chosen port here]
+```
 
 ### look into h5 files
 how to open hdfview gui
