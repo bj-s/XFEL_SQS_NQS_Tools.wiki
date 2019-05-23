@@ -45,3 +45,7 @@ http://max-jhub.desy.de
 For a general introduction see [XFEL Workshop Jan 17](https://github.com/takluyver/jupyter-intro-xfel-jan17/blob/master/Index.ipynb)
 
 See ...
+
+# Helpful Links
+
+See also [XFEL May 2019 Wiki Page](old-contents)
