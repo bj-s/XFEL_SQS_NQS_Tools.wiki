@@ -43,7 +43,7 @@ Therefore see ...
 ## Prepare to run the code
 
 To be able to use the code you need to install the python module from the git. As of now (21.05.19) this is called 
->  xfelmay2019
+>  sqs_nqs_tools
 
 Also, the anaconda module needs to be loaded
 
