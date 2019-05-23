@@ -34,6 +34,9 @@ In general online analysis scripts can be run in 'real' live mode with the argum
 
 Online analysis scripts are located in the `scripts` directory.
 
+
+**IMPORTANT : When you work with geany as a text editor to edit python files please tick the option "replace tabs with space"; This is located in Edit -> Preferences -> Files -> Saving files. Otherwise this will cause errors in exisiting files.**
+
 ## Status of DataStream `daqalive.py`
 
 Displays a window showing either a red (no data stream) or green (data stream incoming) box.
