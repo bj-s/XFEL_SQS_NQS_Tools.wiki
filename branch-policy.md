@@ -13,6 +13,18 @@ Stable (stable version, eg. end of some beamtime)
 
 Topic depended. You may open a new brand when you have to do significant changes eg. on dependencies like the python module.
 
+### How to add a new branch
+
+First you do it locally in your working copy. Therefore you checkout the branch you want to create the new one from. Then you do:
+```
+git checkout -b [new branch name]
+```
+To make the branch available to everyone from the project (this is not necessary for all cases!!! you can decide whether you want to do it or not)
+```
+git push origin [new branch name]
+```
+There are even options to have locally a different name from what is on the gitlab (remote) repo. Therefore checkout the git documentation on branches.
+
 ## How to merge from master to stable
 
 ```
