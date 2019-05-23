@@ -12,6 +12,14 @@ Our terminology follows the terminology common at SQS
 
 * Offline Analysis: Analysis of data after the beamtime or at least some hours after data generation using the h5 files
 
+## Software
+
+The analysis is done with the help of a user-written python module called `sqs_nqs_tools`.
+
+While the online analysis is based on scripts (see directory `scripts`), the semi-online and offline analysis is using jupyter notebooks (see directory `notebooks`). These notebooks are written in python aswell. 
+
+In principle it is also possible to user jupyter notebooks with MATLAB2018b, as EuXFEL provides a kernel for it.
+
 # Getting Started
 
 ## Setup
@@ -40,13 +48,13 @@ More information can be found on the page [Online Analysis](online-analysis)
 
 Based on jupyter notebooks. Not directly accessible from control pcs.
 
-http://max-jhub.desy.de
+For documentation of SQS NQS Tools semi-online and offline analysis see ...
 
 ### Jupyter Notebooks
 
 For a general introduction see [XFEL Workshop Jan 17](https://github.com/takluyver/jupyter-intro-xfel-jan17/blob/master/Index.ipynb)
 
-See ...
+You can access and run the jupyter notebooks from any internet connected PC there: http://max-jhub.desy.de
 
 # Helpful Links
 
