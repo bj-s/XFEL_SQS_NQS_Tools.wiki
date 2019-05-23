@@ -42,6 +42,6 @@ http://max-jhub.desy.de
 
 ### Jupyter Notebooks
 
-For a general introduction see ...
+For a general introduction see [XFEL Workshop Jan 17](https://github.com/takluyver/jupyter-intro-xfel-jan17/blob/master/Index.ipynb)
 
 See ...
