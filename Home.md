@@ -32,6 +32,8 @@ Online analysis accesses the data stream via Karabo Bridge.
 
 Various scripts based on python are available to monitor instruments while applying a fast first analysis.
 
+**IMPORTANT : When you work with geany as a text editor to edit python files please tick the option "replace tabs with space"; This is located in Edit -> Preferences -> Files -> Saving files. Otherwise this will cause errors in exisiting files.**
+
 More information can be found on the page [Online Analysis](online-analysis)
 
 ## Semi-Online Analysis
