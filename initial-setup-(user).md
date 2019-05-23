@@ -1,20 +1,21 @@
 # General Info
 
-There are two servers / clusters in seperate networks, where the analysis is done on. (ONC for online analysis and maxwell for offline and semi-online analysis)
+There are two servers / clusters in separate networks, where the analysis is done on. (ONC for online analysis and maxwell for offline and semi-online analysis)
 
-There is an experiment directory from which the folders `usr` and `raw` are in sync on both clusters. `scratch` is not synced. 
+There is an experiment directory from which the folders `usr` and `raw` are in sync on both clusters. `scratch` is not synced, *the user home directories are not synced!**
 
-Access to online servers from control PCs  
-`ssh USER@exflonc##`
+
+To access the online servers from control PCs  
+```
+ssh USER@exflonc##
+```
 '##' can be 30-36 during beamtime, 36 at all times (SQS)
 
 access to (offline) maxwell server from internet PC
-
-```ssh USER@bastion.desy.de
-ssh max-exfl```
-
-
-**The user home directories are not synced!**
+```
+ssh USER@bastion.desy.de
+ssh max-exfl
+```
 
 # Setup the Code
 Everybody is supposed to have his/her own working copy of the code, that can be synced via push and pull from the xfel gitlab repository.
