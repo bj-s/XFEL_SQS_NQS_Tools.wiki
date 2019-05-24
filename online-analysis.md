@@ -34,6 +34,114 @@ In general online analysis scripts can be run in 'real' live mode with the argum
 
 Online analysis scripts are located in the `scripts` directory.
 
+# Pipelines, buffers plotting, and how to use these scripts
+
+## Pipelines
+The online analysis uses a pipeline paradigm for processing data. If you aren't used to it, it looks a little odd. The essential idea is that every function is wrapped to become a 'generator', which takes in a stream of data, adds to it or does something to it, and then send it to the next step. Here is an example to read some data, then plot it up:
+
+   
+```
+    ds = online.servedata(source) #get the datastream
+    ds = online.getTof(ds) #get the tofs 
+    ds = online.getImage(ds) #get the image from it
+    ds = online.getSomeDetector(ds, name='phoFlux', spec0='SA3_XTD10_XGM/XGM/DOOCS', spec1='pulseEnergy.photonFlux.value') #get a random piece of data
+    
+    #iterate through and run a plot function
+    for data in ds:
+        plotHits(data)
+```
+
+
+In this code:
+* first we open the datastream to Karabo
+* Next, we add a few different devices into that stream
+* Then, we iterate through the stream and run our plotting function.
+
+The key to remember with the pipeline construction is that nothing happens until we execute the `for` loop. All the lines with `ds = ...` simply tell python what should be done next with the datastream. It's only when we start looping that those functions are actually called.
+
+## Buffers
+
+The sqs_nqs_tools give a few data structures for making live analysis easier. These are:
+
+### Buffers
+
+Buffers are ring buffers which hold a fixed number of elements. These can be single values, or ndarrays like tofs and images. When the buffer is full, the oldest element is thrown out.
+
+Use these to show the last n shots/hits, or put scalar values in for plotting integrals
+
+Initialize with just the buffer length: 
+
+```
+#1. setup some plots and buffers
+imBufferLength = 4
+hitBuffer = tools.DataBuffer(imBufferLength) #a buffer to store images in
+tofBuffer = tools.DataBuffer(imBufferLength) #a buffer to store tofs in 
+```
+
+Add an item by calling the buffer object :
+
+```
+    hitBuffer(d['image']) #add the image to the hit buffer
+    tofBuffer(d['tof']) #add the tof to the tof buffer
+```
+
+### Sorted buffers
+
+These are like the buffers, but each element has an associated value. Items are only added if this value is larger than the lowest currently in there.
+
+Use these to show a set of the best shots/hits.
+
+Initialization is the same as normal buffers. Adding to these also requires a value:
+
+```
+bestTof(d['tof'], -np.min(d['tof'])) #add the tofs with the biggest peaks
+```
+Note that this always sorts by max, so if you want to find the smallest (like above), negate your values.
+
+### Rolling average
+
+These gives you the average of all the items in the buffer. Use to get a rolling average of the last n tofs/images/scalars. Usage is the same as for normal buffers
+
+## Plotting
+
+### Buffer plots
+
+`ImBufferPlotter` and `TofBufferPlotter` are used for plotting up buffers of images or tofs. Use these to show the last or best images/tofs from some buffer. 
+
+To use, first, outside your plot function define the figures:
+
+```
+hitsFig = online.ImBufferPlotter(imBufferLength, title='4 newest')
+tofFig = online.TofBufferPlotter(imBufferLength, title='4 newest')
+
+```
+
+Then, in the plotting function call the plot functions, passing the buffer:
+
+
+```
+    hitsFig.plotImBuffer(hitBuffer) #plot up the hits
+    tofFig.plotTofBuffer(tofBuffer) #plot up the tofs
+```
+
+### Histograms
+
+`HistogramPlotter` lets you easily plot up histograms of data as it comes in. First, outside the function define a histogram, with a start, end, and number of bins:
+
+```
+#a histogram for tof heights
+lowestTof = online.HistogramPlotter(0, 500, 50, title='tof height')
+```
+
+Updating and plotting happens in one go, just send in every value you want to add to the histogram:
+
+```
+lowestTof(-np.min(d['tof'])) #add tof height to the histogram
+```
+
+# Files
+
+These are the old scripts. They will be updated and made great.
 
 **IMPORTANT : When you work with geany as a text editor to edit python files please tick the option "replace tabs with space"; This is located in Edit -> Preferences -> Files -> Saving files. Otherwise this will cause errors in exisiting files.**
 
