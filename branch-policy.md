@@ -55,7 +55,7 @@ git merge branch_A_dev (there won't be any conflicts now)
 first delete the remote branch (the branch on gitlab, then delete it locally
 
 ```
-git push --delete <remote_name> <branch_name>
+git push <remote_name> --delete <branch_name>
 git branch -d <branch_name>
 ```
 
