@@ -1,3 +1,5 @@
+This module (XFELwas developed at the European XFEL, SQS endstation, NQS instrument. It is supposed to help users deal with the data from the online stream and for analysis of the taken data, working on the maxwell offline cluster. 
+
 The project originates (has been forked) from GitHub project skuschel/XFELMay2019. Significant contribution to that project has been made by M. Ware, S. Kuschel, C. Saladrigas et al. 
 
 # General
