@@ -38,6 +38,12 @@ This will create a sub directory `XFEL_SQS_NQS_Tools` where the code is located.
 
 Changing the directory to that folder `cd XFEL_SQS_NQS_Tools` will enable usage of git commands to manage the code. (sharing you new code with others, get the latest version from the code)
 
+Turn on saving of credentials indefinitely from next login on
+
+```
+git config credential.helper store
+```
+
 Therefore see ...
 
 ## Prepare to run the code
@@ -89,4 +95,3 @@ module load anaconda3/5.2
 
 To make changes effective you need to run `source ~/.zshrc`.
 Please note that these steps have to be done twice - once on maxwell and once on ONC since personal directories are not in sync
-
