@@ -3,6 +3,12 @@
 ## Initial Setup 
 see [Initial Setup (user)](initial-setup-(user))
 
+Turn on saving of credentials indefinitely from next login on
+
+```
+git config credential.helper store
+```
+
 ## How to operate git  - basics
 
 To get the most recent version (eg after somebody updated the code (see below)) execute from the directory of the git:
@@ -35,5 +41,4 @@ git status
 see all available branches with  `git branch -a`
 
 setup another (already existing) than default branch eg.: `git checkout python_module` (when git branch -a lists eg `remotes/origin/python_module`)
-
 
