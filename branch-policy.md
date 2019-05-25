@@ -37,6 +37,30 @@ see all including those avaiable at remote / origin
 git branch -a
 ```
 
+### How to merge two branches in a nice way
+
+Merge `branch_A_dev` into `branch_B_master`
+
+```
+git checkout branch_A_dev
+git merge branch_B_master
+(resolve any merge conflicts if there are any)
+git checkout branch_B_master
+git merge branch_A_dev (there won't be any conflicts now)
+```
+`branch_A_dev` could be deleted now or used for further work on its topic
+
+### How to delete a topic branch (that is also at gitlab) after merging
+
+first delete the remote branch (the branch on gitlab, then delete it locally
+
+```
+git push --delete <remote_name> <branch_name>
+git branch -d <branch_name>
+```
+
+typically `<remote_name>` is `origin`
+
 ## How to merge from master to stable
 
 ```
