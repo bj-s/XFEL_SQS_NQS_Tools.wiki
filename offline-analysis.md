@@ -1,0 +1,22 @@
+# Setup
+
+2 options
+## Working on an internet connected PC
+use http://max-jhub.desy.de
+## Working on control network pc
+open a terminal and do the following
+```
+ssh [user]@exflonc[nr]
+jupyterhub
+```
+open a browser on control network pc and type URL:
+```
+exflonc[nr]:8000
+```
+login with upex credentials. This can be used only by one  user at a time. If another user wants to start jupyterhub on the same node - he/she maybe has to specify an alternative port. You can start working on the notebook. Ignore the outputs you get in the terminal window that has been opened in the beginning.
+
+# Introduction
+
+see Jupyter notebook `SQS_NQS_Tools offline intro.ipynb`. 
+
+Tells also how to work with tof data.
