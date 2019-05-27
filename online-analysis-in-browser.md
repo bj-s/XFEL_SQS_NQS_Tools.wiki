@@ -1,0 +1,23 @@
+The implementation second option for an online analysis interface has been started. With his method we serve the live plots into the browser of any machine in the control room (currently only one at a time). 
+
+The online analysis code is still run on an `exflonc` (ONC) node. With the help of the python module `datashader` even large data sets can be visualized fast (tested with 2Hz emulated live signal 400k points tof trace, but benchmarks indicate 10Hz is possible).
+
+The generated graphs are interactive, allowing you to zoom into the plot or to move it within the frame of the plot. It (easily) possible to synchronize the view for 2 plots (eg zoom and axis ranges coupled, still interactive). 
+
+# Prerequisites
+To be able to use the codes developed for the SQS NQS module, additional python modules have to be installed on ONC. You can ask CAS to assist you with that. As of today (27.05.19) the following modules are missing:
+1. **UPGRADE:** ipywidgets (v7.4.2)
+2. **UPGRADE:** bokeh (v1.1.0)
+3. datashader (v0.7.0) + dependencies:
+    - param (v1.9.0)
+    - dask (v1.2.2)
+    - colorcet (v2.0.1)
+    - distributed (v1.28.1)
+    - pyct (v0.4.6)
+4. holoviews (v1.12.3) + dependencies:
+    - pyviz-comms (v0.7.2)
+
+*Already installed dependencies where not mentioned)*
+
+
+
