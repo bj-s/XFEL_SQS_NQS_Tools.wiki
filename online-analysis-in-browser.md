@@ -21,5 +21,15 @@ To be able to use the codes developed for the SQS NQS module, additional python 
 
 *Already installed dependencies where not mentioned)*
 
+# How to run existing scripts
+
+in the following example we execute from the scripts directory a command that serves a bokeh test file on exflonc36 at port 4997 (can choose freely from not used ports) and it allows also that the generated webpage can be called externally by typing `exflonc36:4997` into the adress bar.
+
+```
+bokeh serve d-bjoerns_testy_bokeh_live.py --port 4997 --allow-websocket-origin exflonc36:4997
+```
+
+*note: in order to see plots either a karabo emulated stream needs to be started in advance or a real live stream must be present. The `source` variable (hardcoded) in the python file needs to be configured accordingly*
+
 
 
