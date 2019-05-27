@@ -7,7 +7,7 @@ The generated graphs are interactive, allowing you to zoom into the plot or to m
 ![Screenshot_from_2019-05-27_23-06-11](/uploads/1d1d015c98b876c44610a256fcc29869/Screenshot_from_2019-05-27_23-06-11.png)
 
 # Prerequisites
-To be able to use the codes developed for the SQS NQS module, additional python modules have to be installed on ONC. You can ask CAS to assist you with that. As of today (27.05.19) the following modules are missing:
+To be able to use the codes developed for the SQS NQS module, additional python modules have to be installed on ONC. You can ask CAS to assist you with that, since ONC nodes have no internet access it is not as easy as usually. As of today (27.05.19) the following modules are missing:
 1. **UPGRADE:** ipywidgets (v7.4.2)
 2. **UPGRADE:** bokeh (v1.1.0)
 3. datashader (v0.7.0) + dependencies:
