@@ -32,9 +32,9 @@ For initial setup per user see [Initial Setup (User)](initial-setup-(user))
 
 ## GitLab / GitHub / Git
 
-For a general introduction see ...
-
 For beamline / experiment specific information / introduction see [Introduction git](Introduction---Git)
+
+For a general introduction see https://guides.github.com/activities/hello-world/
 
 ## Online Analysis
 
