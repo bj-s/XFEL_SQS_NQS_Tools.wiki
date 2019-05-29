@@ -1,4 +1,4 @@
-**XFEL Infrastructure**
+# XFEL Infrastructure
 
 At the European XFEL, control network and the internet are strictly separated. In between, there are the internal websites https://in.xfel.eu/ , which can be accessed from both worlds.
 
@@ -21,9 +21,7 @@ ssh max-exfl
 
 There is an experiment directory from which the folders `usr` and `raw` are in sync on both clusters. `scratch` is not synced, *the user home directories are not synced!*
 
-
-![XFEL_dataflow__3_](/uploads/58506b80f603945a5112d2b32533e5e9/XFEL_dataflow__3_.png)
-
+![XFEL_dataflow__2_](/uploads/9a54920d05a5b2a385daf46b890f109f/XFEL_dataflow__2_.png)
 
 
 Some important URLS <br> 
