@@ -19,11 +19,15 @@ ssh USER@bastion.desy.de
 ssh max-exfl
 ```
 
-There is an experiment directory from which the folders `usr` and `raw` are in sync on both clusters. `scratch` is not synced, *the user home directories are not synced!**
+There is an experiment directory from which the folders `usr` and `raw` are in sync on both clusters. `scratch` is not synced, *the user home directories are not synced!*
 
 
 ![XFEL_dataflow__3_](/uploads/58506b80f603945a5112d2b32533e5e9/XFEL_dataflow__3_.png)
 
 
 
-One of the most important URLS are the git https://in.xfel.eu/gitlab, the elog https://in.xfel.eu/elog, the Metadata Catalogue MyMDC https://in.xfel.eu/metadata/ and the Readthedocs https://in.xfel.eu/readthedocs/ .
+Some important URLS <br> 
+git https://in.xfel.eu/gitlab  <br>
+elog https://in.xfel.eu/elog  <br>
+Metadata Catalogue MyMDC https://in.xfel.eu/metadata/ <br>
+Readthedocs https://in.xfel.eu/readthedocs/
