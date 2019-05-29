@@ -1,4 +1,4 @@
-# getting started with git
+# Getting started with git
 
 ## Initial Setup 
 see [Initial Setup (user)](initial-setup-(user))
