@@ -29,7 +29,7 @@ There is an experiment directory from which the folders `usr` and `raw` are in s
 
 Data from the experiments are stored on the online and maxwell server. The folder structure is identical on both clusters. 
 
-`/gpfs/exfel/exp/SQS/201802/p002150/
+`/gpfs/exfel/exp/SQS/201802/p002150/`
 
 
 ## Some important URLS <br> 
