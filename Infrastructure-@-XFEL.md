@@ -29,7 +29,8 @@ There is an experiment directory from which the folders `usr` and `raw` are in s
 
 Data from the experiments are stored on the online and maxwell server. The folder structure is identical on both clusters. 
 
-`/gpfs/exfel/exp/SQS/201802/p002150/`
+`/gpfs/exfel/exp/SQS/201802/p002150/` <br>
+In this case `201802` is the proposal call and `p002150` is the proposal number. These numbers have to be replaced with the numbers corresponding to the respective experiment.
 
 
 ## Some important URLS <br> 
