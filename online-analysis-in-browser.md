@@ -28,6 +28,11 @@ in the following example we execute from the scripts directory a command that se
 ```
 bokeh serve d-bjoerns_testy_bokeh_live.py --port 4997 --allow-websocket-origin exflonc36:4997
 ```
+for debugging:
+
+```
+bokeh serve d-bjoerns_testy_bokeh_live.py --port 4997 --allow-websocket-origin exflonc36:4997 --log-level debug
+```
 
 *note: in order to see plots either a karabo emulated stream needs to be started in advance or a real live stream must be present. The `source` variable (hardcoded) in the python file needs to be configured accordingly*
 
