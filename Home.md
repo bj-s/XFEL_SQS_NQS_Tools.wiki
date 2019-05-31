@@ -10,7 +10,7 @@ Our terminology follows the terminology common at SQS
 
 * Online Analysis: Analysis / mostly monitoring using the live data stream (~few seconds after event)
 
-* Semi-Online Analysis: Analysis at beamline using preprocessed h5 files (~few minutes after event)
+* Semi-Online Analysis or offline: Analysis at beamline using preprocessed h5 files (~few minutes after event)
 
 * Offline Analysis: Analysis of data after the beamtime or at least some hours after data generation using the h5 files
 
