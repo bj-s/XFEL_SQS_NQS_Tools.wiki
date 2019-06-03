@@ -145,9 +145,7 @@ Updating and plotting happens in one go, just send in every value you want to ad
 lowestTof(-np.min(d['tof'])) #add tof height to the histogram
 ```
 
-# Files
-
-These are the old scripts. They will be updated and made great.
+# Files / Scripts
 
 **IMPORTANT : When you work with geany as a text editor to edit python files please tick the option "replace tabs with space"; This is located in Edit -> Preferences -> Files -> Saving files. Otherwise this will cause errors in exisiting files.**
 
@@ -155,17 +153,35 @@ These are the old scripts. They will be updated and made great.
 
 Displays a window showing either a red (no data stream) or green (data stream incoming) box.
 
-## Live View TOF Data `toflive.py`
+Usage
+```
+python daqalive.py [tcp://ip-adress:port or live]
+```
+![Screenshot_from_2019-06-03_20-31-05](/uploads/1dded6692d454d6c7555ef68dea82498/Screenshot_from_2019-06-03_20-31-05.png)
+
+## Archived Scripts/Files from SQS 2430 and SQS 2170 (May 2019)
+
+*to be found the sub directory xfelmay2019*
+
+### Live View TOF Data `xfelmay2019-toflive.py`
+
+Status 03.06.19 tested -> script still works with current module
 
 Displays 2 windows; one showing the history of certain integrals (limits set in code) over time and one window showing live tof together with a rolling average.
 
 The range of the TOF spectrum that is shown can be changed in this script in the `main` function.
 
-## Live View MCP Data `imagepreview.py`
+Usage
+```
+python xfelmay2019-toflive.py [tcp://ip-adress:port or live]
+```
+![Screenshot_from_2019-06-03_20-40-29](/uploads/509ddd8ca2f0dbb7d760a1180267194e/Screenshot_from_2019-06-03_20-40-29.png)
+
+### Live View MCP Data `xfelmay2019-imagepreview.py`
 
 ...
 
-### Some Comments 
+## Some Comments 
 (got this working with emulated stream of data from run 244 of experiment 2176)
 
 Apparently depending on experiment situation the paths for the devices or even the data structure changes. Right now (22.05.19) these changes have to be made in the python module `sqs_nqs_tools` in the file `dataaccess.py`. 
