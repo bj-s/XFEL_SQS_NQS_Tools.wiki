@@ -169,6 +169,8 @@ older scripts may not support `[offline]` or no argument or no argument may lead
 
 **Folder Structure**
 
+***please make use of `git mv` when you move files around***
+
 `scripts` is the main directory - directly in there you should find / put working scripts, these shall be documented in the following subsections. These scripts should work for every normal user without requiring some extra installations or so ...
 
 `scripts/dev` here you find ideas or things that are still incomplete and thus in development
@@ -176,6 +178,7 @@ older scripts may not support `[offline]` or no argument or no argument may lead
 `scripts/Archive` contains script that typically aren't used anymore and may are not up to date or have some parameters that you do not expect hard coded, some of them still work just fine - a few are documented below in the **Archive** section.
 
 `scripts/bokeh_live` is a folder that accommodates another set of tools and scripts for live analysis - these require some special installations which are not provided to people at XFEL by default. You will need to as CAS first for assistance to install the required python modules. See [Online Analysis in Browser](online-analysis-in-browser) for details and documentation of the tools. As the title already says the display of the generated graphs is provided by a browser. Therefor the browser of any control pc might be used, while the computational things occur on an ONC node. (Maybe controlled from another terminal than the one displaying it)
+
 
 ## A simple live TOF viewer `tofLive_simple.py`
 
