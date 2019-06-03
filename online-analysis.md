@@ -159,6 +159,18 @@ python daqalive.py [tcp://ip-adress:port or live]
 ```
 ![Screenshot_from_2019-06-03_20-31-05](/uploads/1dded6692d454d6c7555ef68dea82498/Screenshot_from_2019-06-03_20-31-05.png)
 
+## A simple live TOF viewer `tofLive_simple.py`
+
+Displays a live TOF signal. This is a good script to get started with the online analysis based on pyqt. A range for the TOF trace (first sample, last sample to be plotted) may is specified at the top of the file by changing the variable `tof_range`.
+
+Usage
+```
+python tofLive_simple.py [tcp://ip-adress:port or live or offline]
+```
+*If no argument is given the script will use the defaults specified in the python module file `sqs_nqs_tools/experimentDefaults.py`. Also the values for live or offline can be set in that file.*
+
+![Screenshot_from_2019-06-03_21-09-35](/uploads/9cbe4d6f7730edebfed94a63f579c5cd/Screenshot_from_2019-06-03_21-09-35.png)
+
 ## Archived Scripts/Files from SQS 2430 and SQS 2170 (May 2019)
 
 *to be found the sub directory xfelmay2019*
