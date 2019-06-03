@@ -149,27 +149,31 @@ lowestTof(-np.min(d['tof'])) #add tof height to the histogram
 
 **IMPORTANT : When you work with geany as a text editor to edit python files please tick the option "replace tabs with space"; This is located in Edit -> Preferences -> Files -> Saving files. Otherwise this will cause errors in exisiting files.**
 
-## Status of DataStream `daqalive.py`
+**Usage**
 
-Displays a window showing either a red (no data stream) or green (data stream incoming) box.
+recent scripts (those using the parser from the python module) should be started by:
+```
+python [script] [tcp://ip-adress:port or live or offline]
+```
+*If no argument is given the script will use the defaults specified in the python module file `sqs_nqs_tools/experimentDefaults.py`. Also the values for live or offline can be set in that file.*
 
-Usage
-```
-python daqalive.py [tcp://ip-adress:port or live]
-```
-![Screenshot_from_2019-06-03_20-31-05](/uploads/1dded6692d454d6c7555ef68dea82498/Screenshot_from_2019-06-03_20-31-05.png)
+older scripts may not support `[offline]` or no argument or no argument may lead to a hard coded default.
 
 ## A simple live TOF viewer `tofLive_simple.py`
 
 Displays a live TOF signal. This is a good script to get started with the online analysis based on pyqt. A range for the TOF trace (first sample, last sample to be plotted) may is specified at the top of the file by changing the variable `tof_range`.
 
-Usage
-```
-python tofLive_simple.py [tcp://ip-adress:port or live or offline]
-```
-*If no argument is given the script will use the defaults specified in the python module file `sqs_nqs_tools/experimentDefaults.py`. Also the values for live or offline can be set in that file.*
-
 ![Screenshot_from_2019-06-03_21-09-35](/uploads/9cbe4d6f7730edebfed94a63f579c5cd/Screenshot_from_2019-06-03_21-09-35.png)
+
+## `showHits.py`
+
+## `tofLive_He.py`
+
+## Status of DataStream `daqalive.py`
+
+Displays a window showing either a red (no data stream) or green (data stream incoming) box. Please take care to reconfigure the hard coded function `isAlive(ds)` - otherwise the output may not be useful. (except: If no datastream available at all program may not start)
+
+![Screenshot_from_2019-06-03_20-31-05](/uploads/1dded6692d454d6c7555ef68dea82498/Screenshot_from_2019-06-03_20-31-05.png)
 
 ## Archived Scripts/Files from SQS 2430 and SQS 2170 (May 2019)
 
