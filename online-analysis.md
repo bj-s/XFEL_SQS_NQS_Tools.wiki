@@ -38,6 +38,12 @@ See also below the topic **"Files / Scripts"** for some instructions on how to r
 
 # How to Code for Online Analysis: Pipelines, buffers, plotting, and how to use these scripts
 
+For the upcoming introduction the following import statements were made in the head of the file:
+```
+import sqs_nqs_tools.online as online
+import sqs_nqs_tools as tools
+``` 
+
 ## Pipelines
 The online analysis uses a pipeline paradigm for processing data. If you aren't used to it, it looks a little odd. The essential idea is that every function is wrapped to become a 'generator', which takes in a stream of data, adds to it or does something to it, and then send it to the next step. Here is an example to read some data, then plot it up:
 
