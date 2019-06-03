@@ -173,6 +173,14 @@ Displays a live TOF signal. This is a good script to get started with the online
 
 ![Screenshot_from_2019-06-03_21-09-35](/uploads/9cbe4d6f7730edebfed94a63f579c5cd/Screenshot_from_2019-06-03_21-09-35.png)
 
+## An online hit analysis `tofLive_HitAnalysis.py`
+
+This was the tool of choice in the recent weeks of beamtime.
+
+It provides you with a history of the tof heights and integrals (rolling) as well as a all-time histogramm of the tof heights. Whether a hit occured is determined by a threshold on the ToF trace height (max abs value of trace). The ToF trace of the last hit is shown as well as a hitrate history, while for each hitrate calculation the last 100 shots are taken into account. (This can be changed in the code)
+
+![Screenshot_from_2019-06-03_23-58-24](/uploads/3cf84dd55e730c5bb983a29632569fbe/Screenshot_from_2019-06-03_23-58-24.png)
+
 ## `tofLive_integral_and_statistics.py`
 Shows the overall 4 brightest shots, shows the 4 most recent tof traces, shows a histogram of tof heights over all collected shots, shows the 100 most recent integral values of the tof traces. TOF range taken into account is read from experimentDefaults, but can also be specified in the head of the file.
 
@@ -180,9 +188,6 @@ Shows the overall 4 brightest shots, shows the 4 most recent tof traces, shows a
 
 ![Screenshot_from_2019-06-03_22-18-33](/uploads/01af0cc24250faa7b02421a95f5956cc/Screenshot_from_2019-06-03_22-18-33.png)
 
-
-
-## `tofLive_He.py`
 
 ## Status of DataStream `daqalive.py`
 
