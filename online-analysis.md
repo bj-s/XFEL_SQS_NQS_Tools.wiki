@@ -176,9 +176,11 @@ Displays a live TOF signal. This is a good script to get started with the online
 ## `tofLive_integral_and_statistics.py`
 Shows the overall 4 brightest shots, shows the 4 most recent tof traces, shows a histogram of tof heights over all collected shots, shows the 100 most recent integral values of the tof traces. TOF range taken into account is read from experimentDefaults, but can also be specified in the head of the file.
 
+** NOTE: there is some bug in the integral plot, when the buffer length has been reached and it starts to roll over ... **
+
 ![Screenshot_from_2019-06-03_22-18-33](/uploads/01af0cc24250faa7b02421a95f5956cc/Screenshot_from_2019-06-03_22-18-33.png)
 
-## `showHits.py`
+
 
 ## `tofLive_He.py`
 
@@ -205,6 +207,10 @@ Usage
 python xfelmay2019-toflive.py [tcp://ip-adress:port or live]
 ```
 ![Screenshot_from_2019-06-03_20-40-29](/uploads/509ddd8ca2f0dbb7d760a1180267194e/Screenshot_from_2019-06-03_20-40-29.png)
+
+### `showHits.py`
+
+...
 
 ### Live View MCP Data `xfelmay2019-imagepreview.py`
 
