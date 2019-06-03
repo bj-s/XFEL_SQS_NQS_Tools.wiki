@@ -34,7 +34,9 @@ In general online analysis scripts can be run in 'real' live mode with the argum
 
 Online analysis scripts are located in the `scripts` directory.
 
-# Pipelines, buffers, plotting, and how to use these scripts
+See also below the topic **"Files / Scripts"** for some instructions on how to run existing files and a description of some selected scripts.
+
+# How to Code for Online Analysis: Pipelines, buffers, plotting, and how to use these scripts
 
 ## Pipelines
 The online analysis uses a pipeline paradigm for processing data. If you aren't used to it, it looks a little odd. The essential idea is that every function is wrapped to become a 'generator', which takes in a stream of data, adds to it or does something to it, and then send it to the next step. Here is an example to read some data, then plot it up:
