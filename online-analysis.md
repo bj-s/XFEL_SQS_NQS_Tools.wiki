@@ -173,6 +173,11 @@ Displays a live TOF signal. This is a good script to get started with the online
 
 ![Screenshot_from_2019-06-03_21-09-35](/uploads/9cbe4d6f7730edebfed94a63f579c5cd/Screenshot_from_2019-06-03_21-09-35.png)
 
+## `tofLive_integral_and_statistics.py`
+Shows the overall 4 brightest shots, shows the 4 most recent tof traces, shows a histogram of tof heights over all collected shots, shows the 100 most recent integral values of the tof traces. TOF range taken into account is read from experimentDefaults, but can also be specified in the head of the file.
+
+![Screenshot_from_2019-06-03_22-18-33](/uploads/01af0cc24250faa7b02421a95f5956cc/Screenshot_from_2019-06-03_22-18-33.png)
+
 ## `showHits.py`
 
 ## `tofLive_He.py`
@@ -185,7 +190,7 @@ Displays a window showing either a red (no data stream) or green (data stream in
 
 ## Archived Scripts/Files from SQS 2430 and SQS 2170 (May 2019)
 
-*to be found the sub directory xfelmay2019*
+*to be found the sub directory Archive*
 
 ### Live View TOF Data `xfelmay2019-toflive.py`
 
