@@ -48,3 +48,15 @@ tof = tof_read(path)
 ```
 Returns all tof traces in the specified path. The returned structure includes a 1024xN object of the images and a list of the respective trainIds.
 
+## PNCCD scripts
+The script
+```
+simple_hit_finder_V2.m
+```
+Finds hits in the pnccd data. It needs the number of the run and the corresponding background run. The background run should be located in the database files; as soon as
+```
+load_and_save_backgrounds_add.m
+```
+was used once for the given background run.
+The script finds the hits using the function find_hits_hist.m and then looks for massive ionizing particles with is_MIP.m. For these two parts of the hit finders, the two parameters fac_hit and mip_th are important. A smaller fac_hit means a more sensitive hit finding. A small mip_th means a smaller threshold to identify hits as MIPs (care: if it is too small, hits may be classified as MIPs).
+Afterwards it plots the hits and saves the trainIDs of the hits into the database. Therefore the ID of the dark run is needed to ensure database completeness. In addition, the script can save the pnncd data of hits as .mat files.
