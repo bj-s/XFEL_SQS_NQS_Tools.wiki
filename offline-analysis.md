@@ -37,9 +37,5 @@ data = pnccd_read(path)
 data = pnccd_read(path, 'files', files)
 data = pnccd_read(path, 'trainId', trainId)
 ```
-Returns all pnccd images contained in the specified path or only the images in the specified files or images for given trainIds.
+Returns all pnccd images contained in the specified path or only the images in the specified files or images for given trainIds. The data structure will include a list of the respective trainIds and a 1024x1024xN object of the images. All images are transposed to match the orientation of the images in the online analysis tools.
 
-```
-
-```
-Returns all pnccd images contained in the files with number ()fields in the specified path.
