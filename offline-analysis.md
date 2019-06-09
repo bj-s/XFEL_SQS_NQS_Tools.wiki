@@ -33,5 +33,13 @@ path = get_path(instrument_cycle, proposal_nr, location, run);
 Returns the path to the current run for given instrument cycle, proposal number, run number and a specified data location (e.g. location = 'raw' or 'proc').
 ## PNCCD scripts
 ```
-data = pnccd_read()
+data = pnccd_read(path)
+data = pnccd_read(path, 'files', files)
+data = pnccd_read(path, 'trainId', trainId)
 ```
+Returns all pnccd images contained in the specified path or only the images in the specified files or images for given trainIds.
+
+```
+
+```
+Returns all pnccd images contained in the files with number ()fields in the specified path.
