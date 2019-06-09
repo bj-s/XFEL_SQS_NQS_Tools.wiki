@@ -61,3 +61,11 @@ was used once for the given background run.
 The script finds the hits using the function **find_hits_hist.m** and then looks for massive ionizing particles with **is_MIP.m**. For these two parts of the hit finders, the two parameters fac_hit and *mip_th* are important. A smaller *fac_hit* means a more sensitive hit finding. A small *mip_th* means a smaller threshold to identify hits as MIPs (care: if it is too small, hits may be classified as MIPs).
 
 Afterwards it plots the hits and saves the trainIDs of the hits into the database (*save_db_flag*). Therefore the ID of the dark run is needed to ensure database completeness. In addition, the script can save the pnncd data of hits as .mat files (*save_mat_flag*).
+
+
+## Load and save hits
+The script
+```
+load_and_save_images.m
+```
+Exports all hits from the list *runs_to_export* into the path *image_save_path* as .png files from the database. For plotting, the colorbar limit *clim_lo* and *clim_hi* as well as the *gap_size* (in mm) have to be specified.
