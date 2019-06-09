@@ -28,6 +28,10 @@ In the following, the so far available Matlab scripts for offline analysis are l
 
 ## General
 ```
+path = get_path(instrument_cycle, proposal_nr, location, run);
+```
+Returns the path to the current run for given instrument cycle, proposal number, run number and a specified data location (e.g. location = 'raw' or 'proc').
+## PNCCD scripts
+```
 data = pnccd_read()
 ```
-## PNCCD scripts
