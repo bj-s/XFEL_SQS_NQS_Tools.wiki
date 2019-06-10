@@ -39,19 +39,19 @@ bokeh serve d-bjoerns_testy_bokeh_live.py --port 4997 --allow-websocket-origin e
 
 # Existing Analysis Scripts
 
-## PNCCD and TOF Hit Finder & Live Monitor 'bokeh_pnCCD_OnlineDAQ.py'
+## PNCCD and TOF Hit Finder & Live Monitor `bokeh_pnCCD_OnlineDAQ.py`
 
 This Script was used for SQS2195 live stream analysis. It found the first CDI seen on the SQS PNCCD.
 
 ![Screenshot_from_2019-06-09_04-46-35](/uploads/1a6f20b16ec5ca5e2ede0fe5e143963c/Screenshot_from_2019-06-09_04-46-35.png)
 
-## Straylight Optimization Tool 'bokeh_strayLightOpt.py'
+## Straylight Optimization Tool `bokeh_strayLightOpt.py`
 
 Used at SQS2195 for Straylight optimization on PNCCD at beginning of each Shift.
 
 ![Screenshot_from_2019-06-09_22-29-36](/uploads/9ca0de02e9ef1c9f259bbe88fa704d86/Screenshot_from_2019-06-09_22-29-36.png)
 
-## LAUNA Alignment Tool (TOF TOOL) 'bokeh_TOFonly_OnlineDAQ.py'
+## LAUNA Alignment Tool (TOF TOOL) `bokeh_TOFonly_OnlineDAQ.py`
 
 Used for LAUNA source alignment in SQS2195 gives live feedback on integrals over tof regions, shows a live tof and a tof over a rolling average.
 
@@ -61,7 +61,7 @@ Used for LAUNA source alignment in SQS2195 gives live feedback on integrals over
 
 # Existing "Helper" Scripts
 
-## background_for_bokeh.py
+## `background_for_bokeh.py`
 
 generates files used by bokeh pnccd script for background substraction and hit finding
 
