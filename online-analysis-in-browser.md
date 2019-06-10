@@ -43,6 +43,8 @@ bokeh serve d-bjoerns_testy_bokeh_live.py --port 4997 --allow-websocket-origin e
 
 This Script was used for SQS2195 live stream analysis. It found the first CDI seen on the SQS PNCCD.
 
+![Screenshot_from_2019-06-09_04-46-35](/uploads/1a6f20b16ec5ca5e2ede0fe5e143963c/Screenshot_from_2019-06-09_04-46-35.png)
+
 ## Straylight Optimization Tool 'bokeh_strayLightOpt.py'
 
 Used at SQS2195 for Straylight optimization on PNCCD at beginning of each Shift.
