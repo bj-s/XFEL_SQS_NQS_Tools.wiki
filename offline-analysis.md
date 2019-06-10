@@ -69,3 +69,13 @@ The script
 load_and_save_images.m
 ```
 Exports all hits from the list *runs_to_export* into the path *image_save_path* as .png files from the database. For plotting, the colorbar limit *clim_lo* and *clim_hi* as well as the *gap_size* (in mm) have to be specified.
+
+## Radial integral
+```
+[radiusAxis,radiusInt] = get_radial_integral(imgInt,imgMask,minval,center,nrad)
+```
+This function calculates the radial integral of a scattering image *imtInt*. And gives back the radius axis in pixels.
+*  *imtMask* Is a mask to mask unwanted areas for the integration. Areas that are zero get cut away, areas that are one will be used. Also one can use the function **mask_from_img** to calculate a mask from an image.
+*  *minval* is the minimum value used for radial integration. Everything below it is set to zero.
+*  *center* is the center of the image
+*  *nrad* is the number of ticks of the radial axis
