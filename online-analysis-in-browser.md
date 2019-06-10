@@ -37,4 +37,29 @@ bokeh serve d-bjoerns_testy_bokeh_live.py --port 4997 --allow-websocket-origin e
 *note: in order to see plots either a karabo emulated stream needs to be started in advance or a real live stream must be present. The `source` variable (hardcoded) in the python file needs to be configured accordingly*
 
 
+# Existing Analysis Scripts
+
+## PNCCD and TOF Hit Finder & Live Monitor 'bokeh_pnCCD_OnlineDAQ.py'
+
+This Script was used for SQS2195 live stream analysis. It found the first CDI seen on the SQS PNCCD.
+
+## Straylight Optimization Tool 'bokeh_strayLightOpt.py'
+
+Used at SQS2195 for Straylight optimization on PNCCD at beginning of each Shift.
+
+![Screenshot_from_2019-06-09_22-29-36](/uploads/9ca0de02e9ef1c9f259bbe88fa704d86/Screenshot_from_2019-06-09_22-29-36.png)
+
+## LAUNA Alignment Tool (TOF TOOL) 'bokeh_TOFonly_OnlineDAQ.py'
+
+Used for LAUNA source alignment in SQS2195 gives live feedback on integrals over tof regions, shows a live tof and a tof over a rolling average.
+
+![Screenshot_from_2019-06-10_12-02-12](/uploads/01a5703fcb5a4edd4c3133841681f6de/Screenshot_from_2019-06-10_12-02-12.png)
+
+*Start Stop Button is without function*
+
+# Existing "Helper" Scripts
+
+## background_for_bokeh.py
+
+generates files used by bokeh pnccd script for background substraction and hit finding
 
