@@ -44,13 +44,15 @@ Various scripts based on python are available to monitor instruments while apply
 
 **IMPORTANT : When you work with geany as a text editor to edit python files please tick the option "replace tabs with space"; This is located in Edit -> Preferences -> Files -> Saving files. Otherwise this will cause errors in exisiting files.**
 
-More information can be found on the page [Online Analysis](online-analysis)
+More information can be found on the page [Online Analysis](online-analysis) and [Online Analysis in Browser](online-analysis-in-browser)
 
-## Semi-Online Analysis
+## Semi-Online / Offline Analysis
 
-Based on jupyter notebooks. Not directly accessible from control pcs.
+Based on jupyter notebooks. You can either access a jupyterhub server on maxwell server (not from control network) or launch a jupyterhub from an ONC node and access it from a control PCs browser.
 
-For documentation of SQS NQS Tools semi-online and offline analysis see ...
+For documentation of SQS NQS Tools semi-online and offline analysis see [Offline Analysis](offline-analysis)
+
+Further, tools for matlab offline analysis using the ONC have been developed - see [Matlab Scripts](matlab-scripts) for details.
 
 ### Jupyter Notebooks
 
