@@ -1,5 +1,7 @@
 Welcome to the XFEL2019_OnlineAnalysis wiki!
 
+**As an euXFEL user please login to https://git.xfel.eu/gitlab/SQS/XFEL_SQS_NQS_Tools/wikis/home with you UPEX credentials to get access to the most recent version of the code and to get access to the full and most recent documentation !**
+
 _Most of the contents on this page has been taken from skuschel/XFELMay2019 (Commissioning 2430 and Experiment 2176)_
 
 # Analysis notes
